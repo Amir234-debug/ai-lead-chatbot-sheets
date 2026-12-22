@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leadflow · AI workspace</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M2 22 14 3h9L11 22zm3 10L23 5h10L15 32zm15 0 11-17h5L26 32z"/></svg>Leadflow</div>
+<nav aria-label="Workspace">
+<button class="active" data-page="chat"><i data-i="chat"></i>Live Chat</button>
+<button data-page="leads"><i data-i="users"></i>Leads</button>
+<button data-page="setup"><i data-i="settings"></i>Setup</button>
+</nav>
+<div class="account"><span id="mode" class="pill"><b></b>Connecting</span><span class="avatar">AE</span></div>
+</div></header>
+<main class="wrap">
+<section id="chat">
+<div class="heading"><div><h1>Chat simulator</h1><p>Test customer conversations and watch leads take shape in real time.</p></div>
+<button id="reset" class="outline"><i data-i="plus"></i>New chat</button></div>
+<div class="split">
+<article class="conversation">
+<div class="agent"><span class="bot"><i data-i="bot"></i></span><div><strong id="business">AI assistant</strong><small><b></b>Online</small></div><span class="muted tag"><i data-i="spark"></i>AI assistant</span></div>
+<div id="messages" role="log" aria-live="polite"></div>
+<div class="compose">
+<div class="eyeline"><i data-i="bolt"></i>Quick prompts</div>
+<div id="prompts">
+<button data-text="What are your prices?">What are your prices?</button>
+<button data-text="What services do you offer?">Explore services</button>
+<button data-text="I need a website, my name is Ali and phone is +92 300 1234567. My budget is $2,000 for next month.">Try a sample lead <i data-i="arrow"></i></button>
+</div>
+<form id="send"><textarea rows="1" required maxlength="1500" id="message" aria-label="Customer message" placeholder="Type a customer message…"></textarea><button class="primary" aria-label="Send message"><i data-i="send"></i></button></form>
+</div>
+</article>
+<article class="profile">
+<div class="panel-title"><i data-i="scan"></i>Lead profile<span class="live"><b></b>Live</span></div>
+<div class="details">
+<div class="scoreline">Lead score <span id="score"></span></div>
+<div class="meter"><span></span><span></span><span></span></div>
+<div id="fields"></div>
+<div class="summary"><div class="eyeline"><i data-i="notes"></i>Intent summary</div><p id="summary"></p></div>
+</div>
+<div id="saving"></div>
+</article>
+</div>
+</section>
+<section id="leads" hidden>
+<div class="heading"><div><h1>Leads dashboard</h1><p>Review captured leads and manage follow-ups.</p></div>
+<div class="actions"><button id="samples" class="outline">Load sample data</button><a class="primary" href="/api/export"><i data-i="download"></i>Export CSV</a></div></div>
+<div id="stats"></div>
+<article><div class="filters"><input id="search" type="search" placeholder="Search leads…" aria-label="Search leads"><select id="rating" aria-label="Filter score"><option value="">All scores</option><option>Hot</option><option>Warm</option><option>Cold</option></select><select id="stage" aria-label="Filter status"><option value="">All statuses</option><option>New</option><option>Contacted</option><option>Converted</option></select><button id="retry" class="outline" hidden>Retry pending</button></div>
+<div class="scroll"><table><thead><tr><th>Name</th><th>Phone</th><th>Email</th><th>Service</th><th>Score</th><th>Timestamp</th><th>Status</th><th>Sync source</th></tr></thead><tbody></tbody></table></div>
+<p id="empty">No leads yet. Try a sample conversation or load sample data.</p></article>
+</section>
+<section id="setup" hidden>
+<div class="heading"><div><h1>Business knowledge</h1><p>Customize the facts your assistant uses in every conversation.</p></div></div>
+<div class="split"><article class="editor"><form id="edit"><label>Business name<input required id="company"></label><label>Contact details and hours<textarea required id="contact"></textarea></label>
+<h2>Services</h2><div id="services"></div><button type="button" id="addService" class="outline">+ Add service</button>
+<h2>Frequently asked questions</h2><div id="faqs"></div><button type="button" id="addFAQ" class="outline">+ Add FAQ</button>
+<hr><button class="primary">Save changes</button></form></article>
+<article class="editor"><h2 id="current"></h2><div id="checks"></div><p>These checks show configuration presence. For live mode, set OPENAI_API_KEY and GOOGLE_SHEET_ID in .env, add service_account.json, share the spreadsheet with the service account as Editor and restart the server.</p></article>
+</div></section>
+<div id="notice" role="status" hidden></div>
+</main>
+</body></html>

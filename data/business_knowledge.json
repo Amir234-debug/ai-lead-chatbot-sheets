@@ -1,0 +1,14 @@
+{
+  "name": "Nova Digital",
+  "contact": "hello@nova.example • Mon–Fri, 9 am–6 pm PKT. We work remotely worldwide.",
+  "services": [
+    {"name": "Web design", "keywords": "website, web, websites, landing page, ecommerce, e-commerce, online store, site", "pricing": "Landing pages from $500, business websites from $1,200. Typical delivery in 2–4 weeks."},
+    {"name": "AI automation", "keywords": "ai, chatbot, bot, chatbots, automation, automate, whatsapp bot", "pricing": "Custom chatbots from $800, plus usage fees. Allow 1–3 weeks."},
+    {"name": "Mobile apps", "keywords": "android, app, apps, mobile, ios", "pricing": "Android and iOS MVPs from $3,000. Allow 6–10 weeks."}
+  ],
+  "faqs": [
+    {"question": "How do payments work?", "answer": "We take a 40% deposit and the balance after approval, before launch."},
+    {"question": "Do you offer support after launch?", "answer": "We include 30 days of bug fixes. Ongoing maintenance starts at $100 per month."},
+    {"question": "Can I book a consultation?", "answer": "We offer a free 20-minute discovery call. Share your preferred time and contact details to request one."}
+  ]
+}

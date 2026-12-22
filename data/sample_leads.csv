@@ -1,0 +1,6 @@
+id,timestamp,name,phone,email,service,budget,timeline,summary,score,status,source
+sample-1,2026-01-12T09:00:00+00:00,Ali Khan,+12025550111,ali@example.com,Web design,$1800,2 weeks,Restaurant site with a booking form,Hot,New,Sample
+sample-2,2026-01-11T10:15:00+00:00,Maya Patel,+12025550112,maya@example.com,AI automation,$900,Next month,FAQ chatbot for a clinic,Warm,Contacted,Sample
+sample-3,2026-01-10T12:30:00+00:00,Alex Reed,,alex@example.com,Mobile apps,,,Comparing app packages,Cold,New,Sample
+sample-4,2026-01-09T07:00:00+00:00,Sara Malik,+12025550114,sara@example.com,Mobile apps,$6500,10 weeks,Delivery app MVP,Hot,Converted,Sample
+sample-5,2026-01-08T14:30:00+00:00,Leo Chen,+12025550115,leo@example.com,Web design,,Spring,Portfolio refresh,Warm,Contacted,Sample
